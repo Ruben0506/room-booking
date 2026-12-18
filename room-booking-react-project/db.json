@@ -1,0 +1,12 @@
+{
+  "rooms": [
+    { "id": 1, "name": "Արարատ", "capacity": 8, "location": "2-րդ հարկ", "description": "Լուսավոր հանդիպումների սենյակ՝ մեծ էկրանով։", "equipment": "Պրոյեկտոր, Wi-Fi, գրատախտակ" },
+    { "id": 2, "name": "Սևան", "capacity": 4, "location": "1-ին հարկ", "description": "Հարմարավետ սենյակ փոքր խմբերի համար։", "equipment": "Wi-Fi, հեռուստացույց" },
+    { "id": 3, "name": "Դիլիջան", "capacity": 12, "location": "3-րդ հարկ", "description": "Ընդարձակ սենյակ դասընթացների և քննարկումների համար։", "equipment": "Պրոյեկտոր, Wi-Fi, գրատախտակ, բարձրախոսներ" },
+    { "id": 4, "name": "Գառնի", "capacity": 6, "location": "2-րդ հարկ", "description": "Փոքր և հանգիստ աշխատանքային տարածք։", "equipment": "Wi-Fi, գրատախտակ" }
+  ],
+  "bookings": [
+    { "id": 1, "roomId": 1, "date": "2026-12-19", "startTime": "10:00", "endTime": "11:00", "booker": "Անի Մկրտչյան", "status": "active" },
+    { "id": 2, "roomId": 2, "date": "2026-12-19", "startTime": "13:00", "endTime": "14:30", "booker": "Արամ Սարգսյան", "status": "active" }
+  ]
+}
